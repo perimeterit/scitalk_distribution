@@ -22,6 +22,6 @@
     },
     "homepage": "https://github.com/ryanwellsdotcom/jquery-responsive-tables#readme",
     "dependencies": {
-        "jquery": ">=2.11"
+        "jquery": ">=3.7.0"
     }
 }
