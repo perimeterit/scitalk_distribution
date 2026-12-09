@@ -1423,6 +1423,11 @@ function scitalk_base_update_8124(&$sandbox) {
         \Drupal::logger('scitalk_base')->notice('Created Slideshow field');
     }
 
+    // the following 2 configurations are optional and will only be applied if the config files exist in the module's config/optional directory
+    // this change is needed since these 2 config files were moved to the config/optional directory in order to avoid conflicts with other modules that may have the same config files
+    $config_path = \Drupal::service('extension.path.resolver')->getPath('module', 'scitalk_base') . '/config/optional';
+    $source      = new FileStorage($config_path);
+    
     $view_display = \Drupal::entityTypeManager()->getStorage('entity_view_display');
     $default_view_display = $view_display->load('node.talk.full');
     if (!empty($default_view_display))

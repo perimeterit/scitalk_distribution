@@ -17,6 +17,9 @@ use Drupal\views\Views;
  */
 function cosmos_preprocess_page(&$variables) {
 
+  // Send path to cosmos theme, for including the icon sprite
+  $variables['cosmos_theme_path'] = \Drupal::service('extension.list.theme')->getPath('cosmos');
+
   // Get the route to find out what type of page this is.
   $route = \Drupal::routeMatch();
   $routename = $route->getRouteName();
