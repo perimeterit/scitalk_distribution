@@ -1,6 +1,9 @@
 speaker_autofill:
   js:
     js/scitalk_autofill_speaker.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
 
 scitalk_base:
   version: 0.1
