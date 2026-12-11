@@ -1,0 +1,25 @@
+uuid: bd86264e-413e-4670-81fb-02aca5c0a6b9
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - cosmos
+_core:
+  default_config_hash: f8XpseFApvB8-4DMgokbdKLxoqSoLa8WZWT1t-AxeTY
+id: cosmos_sitebranding
+theme: cosmos
+region: header
+weight: -5
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

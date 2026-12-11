@@ -3,9 +3,9 @@ type: module
 description: Entity for storing SciTalk related media (Videos and ArXiv)
 core: 8.x
 package: SciTalk
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^8 || ^9 || ^10 || ^11
 dependencies:
   - drupal:language
   - media_library:media_library
   - id_link_formatter:id_link_formatter
-  - scitalk:scitalk
+  - inline_entity_form:inline_entity_form

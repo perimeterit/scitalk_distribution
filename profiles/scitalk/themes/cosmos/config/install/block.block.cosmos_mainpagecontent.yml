@@ -1,0 +1,22 @@
+uuid: f66a2a43-0fe4-4340-b001-6e19e81cf6ab
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - cosmos
+_core:
+  default_config_hash: zwZyIOPlgAtoFI4zd88LVm9K5HlPrwHLDCXDx1qRa_A
+id: cosmos_mainpagecontent
+theme: cosmos
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

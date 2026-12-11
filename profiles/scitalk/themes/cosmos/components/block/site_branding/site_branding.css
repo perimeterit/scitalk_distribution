@@ -1,0 +1,37 @@
+.site-branding {
+  a,
+  img {
+    display: block;
+  }
+
+  img {
+    max-height: 4rem;
+  }
+
+  .logo-dark {
+    display: none;
+  }
+}
+
+/*
+ * Swap logo for dark mode
+*/
+@container style(--theme: dark) {
+  .site-branding {
+    .logo-dark {
+      display: block;
+    }
+
+    .logo-light {
+      display: none;
+    }
+  }
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1em;
+  letter-spacing: 0.07rem;
+  text-decoration: none;
+}

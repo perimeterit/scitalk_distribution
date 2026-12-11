@@ -1,0 +1,354 @@
+/**
+ * Video JS
+*/
+
+.video-js {
+  font-size: 14px;
+  overflow: hidden;
+}
+
+/* What are menu button inline? */
+
+.video-js .vjs-menu-button-inline.vjs-slider-active,
+.video-js .vjs-menu-button-inline:focus,
+.video-js .vjs-menu-button-inline:hover,
+.video-js.vjs-no-flex .vjs-menu-button-inline {
+  width: 10em;
+}
+
+.video-js .vjs-menu-button-inline:before {
+  width: 1.5em;
+}
+
+.vjs-menu-button-inline .vjs-menu {
+  left: 3em;
+}
+
+.video-js .vjs-menu-button-inline:hover,
+.video-js.vjs-no-flex .vjs-menu-button-inline {
+  width: 8.35em;
+}
+
+/* Standard controls */
+
+.video-js .vjs-control {
+  width: 3em;
+  color: inherit;
+
+  &:is(:hover, :focus)::before,
+  &:focus {
+    text-shadow: none;
+  }
+}
+
+/* Play button */
+
+.video-js .vjs-big-play-button {
+  --play-button-width: 2em;
+  --play-button-height: 1.6em;
+  top: calc(50% - (var(--play-button-height) / 2));
+  left: calc(50% - (var(--play-button-width) / 2));
+  width: var(--play-button-width);
+  height: var(--play-button-height);
+
+  margin: 0;
+  border: none;
+  transition:
+    border-color 0.4s,
+    outline 0.4s,
+    background-color 0.4s;
+
+  background-color: var(--color-primary);
+  border-radius: 0;
+
+  .vjs-icon-placeholder::before {
+    position: static;
+  }
+}
+
+/* show Play button when video is paused or ended */
+.vjs-paused.vjs-has-started.video-js .vjs-big-play-button,
+.video-js.vjs-ended .vjs-big-play-button,
+.video-js.vjs-paused .vjs-big-play-button {
+  display: block;
+}
+
+.video-js:hover .vjs-big-play-button,
+.video-js .vjs-big-play-button:is(:active, :focus) {
+  background-color: var(--color-secondary);
+  color: var(--color-secondary--foreground);
+}
+
+/* Control bar */
+.video-js .vjs-control-bar {
+  background-color: var(--color-primary);
+  color: var(--color-primary--foreground);
+  font-size: 12px;
+  opacity: 1;
+
+  * {
+    opacity: 1;
+  }
+  /* transition: transform 0.1s ease 0s; */
+}
+
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-active,
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-inactive,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-active,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-inactive,
+.video-js.vjs-has-started.vjs-playing.vjs-user-inactive {
+  .vjs-control-bar {
+    display: block;
+    /* visibility: visible;
+    opacity: 1;
+    transform: translateY(3em);
+    transition: transform 1s ease 0s; */
+  }
+}
+
+/* Fullscreen */
+
+.video-js.vjs-fullscreen,
+.video-js.vjs-fullscreen .vjs-tech {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.video-js .vjs-volume-menu-button.vjs-volume-menu-button-horizontal:hover .vjs-menu .vjs-menu-content {
+  height: 3em;
+  width: 6.35em;
+}
+
+/* Time controls */
+
+.video-js .vjs-spacer,
+.video-js .vjs-time-control {
+  display: flex;
+  flex: 1 1 auto;
+}
+
+.video-js .vjs-time-control {
+  flex: 0 1 auto;
+  padding: 0;
+  width: auto;
+
+  &.vjs-time-divider {
+    width: 14px;
+    div {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  &.vjs-current-time {
+    margin-left: 1em;
+  }
+
+  .vjs-current-time-display,
+  .vjs-duration-display {
+    width: 100%;
+  }
+}
+
+/* Play progress control */
+
+.video-js .vjs-play-progress:before,
+.video-js .vjs-progress-control .vjs-play-progress:before,
+.video-js .vjs-remaining-time,
+.video-js.vjs-live .vjs-time-control.vjs-current-time,
+.video-js.vjs-live .vjs-time-control.vjs-duration,
+.video-js.vjs-live .vjs-time-control.vjs-time-divider,
+.video-js.vjs-no-flex .vjs-time-control.vjs-remaining-time {
+  display: none;
+}
+
+.video-js .vjs-progress-control {
+  position: absolute;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: 0.5em;
+  top: -0.5em;
+
+  .vjs-load-progress,
+  .vjs-play-progress,
+  .vjs-progress-holder {
+    height: 100%;
+  }
+
+  .vjs-progress-holder {
+    background: var(--color-secondary);
+    margin: 0;
+  }
+
+  &:hover {
+    height: 1.5em;
+    top: -1.5em;
+  }
+}
+
+/* Smaller when controls are in active */
+
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-active .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-inactive .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-active .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-inactive .vjs-progress-control,
+.video-js.vjs-has-started.vjs-playing.vjs-user-inactive .vjs-progress-control {
+  height: 0.25em;
+  top: -0.25em;
+  pointer-events: none;
+  transition:
+    height 1s,
+    top 1s;
+}
+
+/* Fullscreen */
+
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-active.vjs-fullscreen .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-paused.vjs-user-inactive.vjs-fullscreen .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-active.vjs-fullscreen .vjs-progress-control,
+.video-js.not-hover.vjs-has-started.vjs-playing.vjs-user-inactive.vjs-fullscreen .vjs-progress-control,
+.video-js.vjs-has-started.vjs-playing.vjs-user-inactive.vjs-fullscreen .vjs-progress-control {
+  opacity: 0;
+  transition: opacity 1s ease 1s;
+}
+
+.video-js.vjs-live .vjs-live-control {
+  margin-left: 1em;
+}
+
+/* Menu button popup (playback speed) */
+.video-js .vjs-menu-button-popup .vjs-menu {
+  left: -3em;
+
+  .vjs-menu-content {
+    width: 12em;
+    left: -1.5em;
+    padding-bottom: 0.5em;
+  }
+
+  .vjs-menu-item,
+  .vjs-menu-title {
+    background-color: #151b17;
+    padding: 0.5em;
+  }
+
+  .vjs-menu-item.vjs-selected {
+    background-color: var(--color-primary);
+    color: var(--color-primary--foreground);
+  }
+}
+
+.vjs-layout-huge .vjs-menu-button-popup .vjs-menu .vjs-menu-content,
+.vjs-layout-large .vjs-menu-button-popup .vjs-menu .vjs-menu-content,
+.vjs-layout-x-large .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+  max-height: 27em;
+}
+
+/*  Other controls */
+
+.video-js {
+  .vjs-mouse-display:after,
+  .vjs-play-progress:after {
+    padding: 0 0.4em 0.3em !important;
+  }
+
+  .vjs-loading-spinner {
+    border-color: #000000;
+  }
+
+  &.vjs-ended .vjs-loading-spinner {
+    display: none;
+  }
+
+  .vjs-play-progress {
+    background: rgba(255, 255, 255, 0.8);
+  }
+
+  .vjs-volume-level {
+    background-color: var(--color-primary--foreground);
+  }
+}
+
+/* Playback speed */
+.vjs-playback-rate {
+  --button-hover-bg-color: transparent;
+  .vjs-playback-rate-value {
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+    justify-content: center;
+  }
+
+  &:is(:hover, :focus) {
+    background: var(--color-secondary);
+    color: var(--color-secondary--foreground);
+  }
+}
+
+/* the playback-rate button is hidden on mobile */
+.video-js.vjs-layout-small .vjs-playback-rate {
+  display: block !important;
+}
+
+/* Copy URL button */
+
+.video-js .vjs-icon-copy-url {
+  cursor: pointer;
+  flex: none;
+}
+
+.video-js .vjs-icon-copy-url .vjs-icon-placeholder,
+.vjs-icon-icon-copy-url-enter {
+  font-family: VideoJS;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.video-js .vjs-icon-copy-url .vjs-icon-placeholder:before,
+.vjs-icon-icon-copy-url-enter:before {
+  content: "";
+  background: url("../../images/icons/link_copy_white.svg") no-repeat center center;
+  background-size: 28px 28px;
+}
+
+/* this is for the preroll video Skip button */
+.preroll-skip-button {
+  background-color: var(--color-primary);
+  bottom: 3rem;
+  right: 1rem;
+}
+
+/* add background color to overlay when tapping on player to better see the pause button */
+.video-js.vjs-playing .vjs-touch-overlay.show-play-toggle {
+  background: #000;
+  opacity: 0.5;
+}
+
+/* Modal dialog - caption settings */
+
+.video-js .vjs-modal-dialog {
+  background: rgba(0, 0, 0, 0.95);
+  font-size: 0.9em;
+  z-index: 5;
+
+  &.vjs-text-track-settings {
+    height: 100%;
+  }
+
+  .vjs-track-settings-controls {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+    button {
+      background: var(--color-primary);
+      color: inherit;
+
+      &:is(:hover, :focus) {
+        background: var(--color-secondary);
+        color: var(--color-secondary--foreground);
+      }
+    }
+  }
+}

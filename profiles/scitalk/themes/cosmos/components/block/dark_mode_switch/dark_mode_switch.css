@@ -1,0 +1,39 @@
+.dark-mode-toggle {
+  ul {
+    display: flex;
+    gap: 0.2rem;
+  }
+
+  svg {
+    color: var(--color-links);
+    opacity: 0.75;
+    height: 1.2rem;
+    width: 1.2rem;
+  }
+
+  button {
+    background-color: transparent;
+    padding: 0.1rem;
+
+    &:is(:hover, :focus) {
+      background-color: transparent;
+      svg {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+/* Highlight the selected option */
+
+html.dark .dark-mode-toggle__button__dark svg,
+html:not(.dark)[data-dark-mode-source="user"]
+  .dark-mode-toggle__button__light
+  svg,
+html[data-dark-mode-source="system"] .dark-mode-toggle__button__system svg {
+  opacity: 1;
+}
+
+html[data-dark-mode-source="system"].dark .dark-mode-toggle__button__dark svg {
+  opacity: 0.75;
+}

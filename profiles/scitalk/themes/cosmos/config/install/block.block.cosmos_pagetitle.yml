@@ -1,0 +1,20 @@
+uuid: a7939839-7120-4bbe-ab5a-f24a25866416
+langcode: en
+status: true
+dependencies:
+  theme:
+    - cosmos
+_core:
+  default_config_hash: DyZzMMkE0GlOQxJhpn-xnxdmmjdUMH3WnnU9FjeZ31I
+id: cosmos_pagetitle
+theme: cosmos
+region: banner
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

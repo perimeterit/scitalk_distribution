@@ -1,0 +1,20 @@
+uuid: 1e62b327-e62a-44d1-a9b9-01af92777c2a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - cosmos
+_core:
+  default_config_hash: yP04zeTni0-XlkXuIQhvemy_ZjElmKxdNB7OtLcpFvg
+id: cosmos_primaryadminactions
+theme: cosmos
+region: admin
+weight: 0
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

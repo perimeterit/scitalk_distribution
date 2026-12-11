@@ -1,0 +1,9 @@
+
+{% embed "cosmos:search_form" with({
+  include_toggle: true,
+  variant: 'site-header'
+}) %}
+  {% block search_form %}
+    {{ content }}
+  {% endblock %}
+{% endembed %}

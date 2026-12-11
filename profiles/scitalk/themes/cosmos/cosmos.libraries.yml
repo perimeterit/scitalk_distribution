@@ -1,0 +1,52 @@
+global:
+  css:
+    base:
+      libraries/global/base/reset.css: {}
+      libraries/global/variables--layout.css: {}
+      libraries/global/variables--colour.css: {}
+      libraries/global//utilities.css: {}
+      libraries/global/base/elements.css: {}
+      libraries/global/base/admin.css: {}
+      libraries/global/base/forms.css: {}
+      libraries/global/base/media.css: {}
+      libraries/global/base/nav.css: {}
+      libraries/global/base/pagers.css: {}
+      libraries/global/base/tabs.css: {}
+      libraries/global/base/buttons.css: {}
+      libraries/global/base/tables.css: {}
+      libraries/js/jquery-responsive-tables/css/responsive-tables.min.css: {}
+    layout:
+      libraries/global/layout/layout-utilities.css: {}
+      libraries/global/layout/maintenance-page.css: {}
+      libraries/global/layout/layout-builder.css: {}
+  js:
+    libraries/js/van11y-accessible-tab-panel-aria/dist/van11y-accessible-tab-panel-aria.min.js:
+      {}
+    libraries/js/jquery-responsive-tables/js/jquery.responsive-tables.js: {}
+    libraries/js/global.js: {}
+  dependencies:
+    - views/views.ajax
+    - core/drupal
+    - core/jquery
+    - core/jquery.once
+modals:
+  css:
+    component:
+      libraries/modals/modals.css: {}
+  js:
+    libraries/modals/van11y-accessible-modal-window-aria/dist/van11y-accessible-modal-window-aria.min.js:
+      {}
+admin:
+  css:
+    component:
+      libraries/admin/layout-builder.css: {}
+hoverintent:
+  js:
+    //cdn.jsdelivr.net/npm/sv-hover-intent@1.0.1/src/sv-hover-intent.min.js:
+      { type: external, minified: true }
+scitalk-tiny-slider:
+  css:
+    component:
+      /libraries/tiny-slider/dist/tiny-slider.css: {}
+  js:
+    /libraries/tiny-slider/dist/min/tiny-slider.js: {}

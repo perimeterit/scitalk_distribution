@@ -1,0 +1,40 @@
+.site-header {
+  display: grid;
+  align-items: center;
+
+  justify-content: space-between;
+  grid-gap: 1rem;;
+
+  position: sticky;
+  top: 0;
+  padding: 1rem;
+  width: 100%;
+  z-index: 12;
+
+}
+
+@media (min-width: 960px) {
+  .site-header {
+    grid-template-columns: auto 1fr auto;
+  }
+}
+
+@media (max-width: 959px) {
+  .site-header {
+    grid-template-columns: 1fr auto auto auto;
+    grid-template-areas: 'logo supplementary-nav search menu-toggle';
+    padding: .8rem;
+
+    .toggle-button.with-icon {
+      --icon-size: 1.5em;
+    }
+
+    .supplementary-nav {
+      grid-area: supplementary-nav;
+    }
+
+    .menu-toggle-wrapper {
+      grid-area: menu-toggle;
+    }
+  }
+}

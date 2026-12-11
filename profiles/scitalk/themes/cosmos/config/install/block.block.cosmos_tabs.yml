@@ -1,0 +1,22 @@
+uuid: 59940802-db2b-447c-a2b9-8e2b039a6d3c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - cosmos
+_core:
+  default_config_hash: 743JB_Kkf3uOHCUI5frDj4U4CaNxKfg1-9dF_lGyqjM
+id: cosmos_tabs
+theme: cosmos
+region: admin
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

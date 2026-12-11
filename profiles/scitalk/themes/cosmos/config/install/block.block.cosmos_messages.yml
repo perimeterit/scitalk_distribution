@@ -1,0 +1,22 @@
+uuid: 2cc42635-dd2d-4063-9570-a64dee1de607
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - cosmos
+_core:
+  default_config_hash: 1oyDzsd64QlZZjXKUN3D5xW3KiVVTYFU6Eg9ZafwT6g
+id: cosmos_messages
+theme: cosmos
+region: admin
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }
